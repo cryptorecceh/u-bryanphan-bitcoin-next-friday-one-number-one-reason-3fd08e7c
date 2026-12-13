@@ -14,11 +14,14 @@ alone took in about $606.1M, more than all twelve funds netted
 together, and FBTC then sold a combined $162.6M on Thursday and
 Friday after the Federal Reserve raised rates on Dec 9 (The Block,
 analysis of SoSoValue data, published Dec 12). The other eleven
-funds were net sellers for the week, so the celebrated return of
-the ETF bid rests on one fund that was already trimming. The call
-prices that concentration: $46,720 is about 2.2% below spot, above
-the Dec 10 intraday low of $46,693 and well above the early-December
-washout, a fade of a one-buyer bid rather than a collapse call.
+funds netted -$35M between them ($571M - $606M), so the celebrated
+return of the ETF bid rests on one fund that was already trimming.
+The call prices that concentration: $46,385 is about 2.9% below
+spot, just under the Dec 10 intraday low of $46,693 and well above
+the early-December washout, a fade of a one-buyer bid rather than
+a collapse call. Revision 2: the first draft called $46,720 with
+the same flow read; a public entry title already used that number
+and another the FBTC angle, so the number and the arithmetic moved.
 """
 import argparse
 import os
@@ -26,8 +29,8 @@ import re
 import sys
 
 ENTRY = (
-    "Bitcoin closes Friday, Dec 18 at $46,720: the ETF bid was one "
-    "fund, FBTC +$606M against +$571M net, and it sold $163M "
+    "Bitcoin closes Friday, Dec 18 at $46,385: FBTC's +$606M hid "
+    "the other eleven funds' -$35M, and FBTC sold $163M "
     "Thursday-Friday after the Fed hike."
 )
 MAX_CHARS = 160

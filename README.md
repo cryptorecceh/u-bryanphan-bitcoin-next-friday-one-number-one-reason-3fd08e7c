@@ -12,18 +12,19 @@ in USDC.
 
 ## The call
 
-> Bitcoin closes Friday, Dec 18 at $46,720: the ETF bid was one fund, FBTC +$606M against +$571M net, and it sold $163M Thursday-Friday after the Fed hike.
+> Bitcoin closes Friday, Dec 18 at $46,385: FBTC's +$606M hid the other eleven funds' -$35M, and FBTC sold $163M Thursday-Friday after the Fed hike.
 
 Grounded in live data at build time (13 Dec 2026): BTC spot
 $47,752.95, up about 11% in seven days. U.S. spot Bitcoin ETFs took
 in $570.9M in the week ended Dec 11, snapping a six-week, $7.78B
 outflow streak, but Fidelity's FBTC alone took in about $606.1M --
-more than all twelve funds netted together -- and then sold a
-combined $162.6M on Thursday and Friday after the Federal Reserve
-raised rates on Dec 9. One buyer carried the bid, and it was
-trimming. The number is a fade of that concentration, not a
-collapse call: about 2.2% below spot, above the Dec 10 intraday
-low of $46,693.
+more than all twelve funds netted together, leaving the other
+eleven at -$35M between them -- and FBTC then sold a combined
+$162.6M on Thursday and Friday after the Federal Reserve raised
+rates on Dec 9. One buyer carried the bid, and it was trimming.
+The number is a fade of that concentration, not a collapse call:
+about 2.9% below spot, just under the Dec 10 intraday low of
+$46,693.
 
 ## Run it
 
